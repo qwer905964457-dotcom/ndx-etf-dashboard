@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 04:03:59",
+  "updated_at": "2026-12-12 06:21:15",
   "market_data_as_of": "2026-12-12",
   "source_note": "ETF溢价优先读取HaoETF公开页面，失败时回退到证券之星折溢价历史；溢价历史百分位通过证券之星历史样本与本地每日样本合并计算；VIX与纳指100优先使用Yahoo Finance公开行情序列，失败时回退Nasdaq官方历史接口、CBOE VIX CSV和Stooq CSV。抓取失败会保留旧值，不会用新时间覆盖成伪最新。综合评分仅用于市场总览横向比较。",
   "risk": {
@@ -147,14 +147,14 @@
       "code": "159501",
       "company": "嘉实",
       "name": "纳指100 ETF",
-      "premium": 17.78,
-      "premium_date": "2026-12-09",
+      "premium": 21.84,
+      "premium_date": "2026-12-10",
       "premium_source": "证券之星折溢价历史",
       "fee": 0.6,
       "tracking": "年化跟踪误差1.10%",
-      "score": 23,
+      "score": 7,
       "grade": "C｜等待回落",
-      "reason": "公开口径溢价17.78%（2026-12-09），综合费率0.60%；评分仅用于市场总览横向比较，首页长期持仓不自动换基。",
+      "reason": "公开口径溢价21.84%（2026-12-10），综合费率0.60%；评分仅用于市场总览横向比较，首页长期持仓不自动换基。",
       "source_url": "https://fund.stockstar.com/funds/f10/fundzyj_159501.html"
     },
     {
@@ -175,14 +175,14 @@
       "code": "159696",
       "company": "易方达",
       "name": "纳指100 ETF",
-      "premium": 18.0,
-      "premium_date": "2026-12-09",
+      "premium": 22.19,
+      "premium_date": "2026-12-10",
       "premium_source": "证券之星折溢价历史",
       "fee": 0.6,
       "tracking": null,
-      "score": 22,
+      "score": 5,
       "grade": "C｜等待回落",
-      "reason": "公开口径溢价18.00%（2026-12-09），综合费率0.60%；评分仅用于市场总览横向比较，首页长期持仓不自动换基。",
+      "reason": "公开口径溢价22.19%（2026-12-10），综合费率0.60%；评分仅用于市场总览横向比较，首页长期持仓不自动换基。",
       "source_url": "https://fund.stockstar.com/funds/f10/fundzyj_159696.html"
     }
   ],
@@ -3623,7 +3623,7 @@
         },
         {
           "date": "2026-12-10",
-          "premium": 18.07
+          "premium": 20.32
         },
         {
           "date": "2026-12-11",
@@ -5070,6 +5070,10 @@
         {
           "date": "2026-12-09",
           "premium": 17.78
+        },
+        {
+          "date": "2026-12-10",
+          "premium": 21.84
         }
       ],
       "159660": [
@@ -5559,7 +5563,7 @@
         },
         {
           "date": "2026-12-10",
-          "premium": 16.49
+          "premium": 18.73
         },
         {
           "date": "2026-12-11",
@@ -6022,6 +6026,10 @@
         {
           "date": "2026-12-09",
           "premium": 18.0
+        },
+        {
+          "date": "2026-12-10",
+          "premium": 22.19
         }
       ]
     },
@@ -6990,9 +6998,9 @@
       }
     ]
   },
-  "checked_at": "2026-12-12 04:03:59",
+  "checked_at": "2026-12-12 06:21:15",
   "update_status": {
-    "funds_updated": 12,
+    "funds_updated": 4,
     "premium_history_updated": 12,
     "risk_series_updated": 2,
     "errors": []
