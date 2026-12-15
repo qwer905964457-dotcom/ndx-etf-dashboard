@@ -1,90 +1,90 @@
 {
-  "updated_at": "2026-12-15 12:03:47",
-  "market_data_as_of": "2026-12-15",
+  "updated_at": "2026-12-16 04:52:11",
+  "market_data_as_of": "2026-12-16",
   "source_note": "ETF溢价优先读取HaoETF公开页面，失败时回退到证券之星折溢价历史；溢价历史百分位通过证券之星历史样本与本地每日样本合并计算；VIX与纳指100优先使用Yahoo Finance公开行情序列，失败时回退Nasdaq官方历史接口、CBOE VIX CSV和Stooq CSV。抓取失败会保留旧值，不会用新时间覆盖成伪最新。综合评分仅用于市场总览横向比较。",
   "risk": {
     "vix": 24.61,
-    "ndx": 26312.85,
-    "change1": 1.28,
-    "change20": -6.99,
-    "vol20": 41.4,
-    "vol60": 32.67,
+    "ndx": 25951.63,
+    "change1": -1.37,
+    "change20": -7.13,
+    "vol20": 41.44,
+    "vol60": 32.71,
     "pe": null,
     "vix_date": "2026-12-14",
     "vix_source": "CBOE VIX历史CSV",
-    "ndx_date": "2026-12-11",
+    "ndx_date": "2026-12-14",
     "ndx_source": "Nasdaq官方历史接口 NDX",
-    "drawdown_from_high": -15.73
+    "drawdown_from_high": -16.89
   },
   "funds": [
     {
       "code": "159941",
       "company": "广发",
       "name": "纳指100 ETF",
-      "premium": 17.67,
-      "premium_date": "2026-12-15",
+      "premium": 19.41,
+      "premium_date": "2026-12-16",
       "premium_source": "HaoETF",
       "fee": 1.0,
       "tracking": null,
-      "score": 19,
+      "score": 12,
       "grade": "C｜等待回落",
-      "reason": "公开口径溢价17.67%（2026-12-15），综合费率1.00%；评分仅用于市场总览横向比较，首页长期持仓不自动换基。",
+      "reason": "公开口径溢价19.41%（2026-12-16），综合费率1.00%；评分仅用于市场总览横向比较，首页长期持仓不自动换基。",
       "source_url": "https://www.haoetf.com/qdii/159941"
     },
     {
       "code": "159632",
       "company": "华安",
       "name": "纳指100 ETF",
-      "premium": 15.63,
-      "premium_date": "2026-12-15",
+      "premium": 17.09,
+      "premium_date": "2026-12-16",
       "premium_source": "HaoETF",
       "fee": 0.8,
       "tracking": null,
-      "score": 29,
+      "score": 24,
       "grade": "C｜等待回落",
-      "reason": "公开口径溢价15.63%（2026-12-15），综合费率0.80%；评分仅用于市场总览横向比较，首页长期持仓不自动换基。",
+      "reason": "公开口径溢价17.09%（2026-12-16），综合费率0.80%；评分仅用于市场总览横向比较，首页长期持仓不自动换基。",
       "source_url": "https://www.haoetf.com/qdii/159632"
     },
     {
       "code": "513100",
       "company": "国泰",
       "name": "纳指100 ETF",
-      "premium": 19.31,
-      "premium_date": "2026-12-15",
+      "premium": 21.08,
+      "premium_date": "2026-12-16",
       "premium_source": "HaoETF",
       "fee": 0.8,
       "tracking": null,
-      "score": 15,
+      "score": 8,
       "grade": "C｜等待回落",
-      "reason": "公开口径溢价19.31%（2026-12-15），综合费率0.80%；评分仅用于市场总览横向比较，首页长期持仓不自动换基。",
+      "reason": "公开口径溢价21.08%（2026-12-16），综合费率0.80%；评分仅用于市场总览横向比较，首页长期持仓不自动换基。",
       "source_url": "https://www.haoetf.com/qdii/513100"
     },
     {
       "code": "513300",
       "company": "华夏",
       "name": "纳指100 ETF",
-      "premium": 16.4,
-      "premium_date": "2026-12-15",
+      "premium": 18.32,
+      "premium_date": "2026-12-16",
       "premium_source": "HaoETF",
       "fee": 0.8,
       "tracking": null,
-      "score": 26,
+      "score": 19,
       "grade": "C｜等待回落",
-      "reason": "公开口径溢价16.40%（2026-12-15），综合费率0.80%；评分仅用于市场总览横向比较，首页长期持仓不自动换基。",
+      "reason": "公开口径溢价18.32%（2026-12-16），综合费率0.80%；评分仅用于市场总览横向比较，首页长期持仓不自动换基。",
       "source_url": "https://www.haoetf.com/qdii/513300"
     },
     {
       "code": "513390",
       "company": "博时",
       "name": "纳指100 ETF",
-      "premium": 16.24,
-      "premium_date": "2026-12-15",
+      "premium": 17.79,
+      "premium_date": "2026-12-16",
       "premium_source": "HaoETF",
       "fee": 0.65,
       "tracking": null,
-      "score": 29,
+      "score": 22,
       "grade": "C｜等待回落",
-      "reason": "公开口径溢价16.24%（2026-12-15），综合费率0.65%；评分仅用于市场总览横向比较，首页长期持仓不自动换基。",
+      "reason": "公开口径溢价17.79%（2026-12-16），综合费率0.65%；评分仅用于市场总览横向比较，首页长期持仓不自动换基。",
       "source_url": "https://www.haoetf.com/qdii/513390"
     },
     {
@@ -105,84 +105,84 @@
       "code": "159659",
       "company": "招商",
       "name": "纳指100 ETF",
-      "premium": 17.99,
-      "premium_date": "2026-12-15",
+      "premium": 19.61,
+      "premium_date": "2026-12-16",
       "premium_source": "HaoETF",
       "fee": 0.65,
       "tracking": null,
-      "score": 22,
+      "score": 15,
       "grade": "C｜等待回落",
-      "reason": "公开口径溢价17.99%（2026-12-15），综合费率0.65%；评分仅用于市场总览横向比较，首页长期持仓不自动换基。",
+      "reason": "公开口径溢价19.61%（2026-12-16），综合费率0.65%；评分仅用于市场总览横向比较，首页长期持仓不自动换基。",
       "source_url": "https://www.haoetf.com/qdii/159659"
     },
     {
       "code": "513110",
       "company": "华泰柏瑞",
       "name": "纳指100 ETF",
-      "premium": 14.46,
-      "premium_date": "2026-12-15",
+      "premium": 16.2,
+      "premium_date": "2026-12-16",
       "premium_source": "HaoETF",
       "fee": 1.0,
       "tracking": null,
-      "score": 32,
+      "score": 25,
       "grade": "C｜等待回落",
-      "reason": "公开口径溢价14.46%（2026-12-15），综合费率1.00%；评分仅用于市场总览横向比较，首页长期持仓不自动换基。",
+      "reason": "公开口径溢价16.20%（2026-12-16），综合费率1.00%；评分仅用于市场总览横向比较，首页长期持仓不自动换基。",
       "source_url": "https://www.haoetf.com/qdii/513110"
     },
     {
       "code": "159513",
       "company": "大成",
       "name": "纳指100 ETF",
-      "premium": 12.01,
-      "premium_date": "2026-12-11",
+      "premium": 15.82,
+      "premium_date": "2026-12-14",
       "premium_source": "证券之星折溢价历史",
       "fee": 1.0,
       "tracking": null,
-      "score": 42,
+      "score": 27,
       "grade": "C｜等待回落",
-      "reason": "公开口径溢价12.01%（2026-12-11），综合费率1.00%；评分仅用于市场总览横向比较，首页长期持仓不自动换基。",
+      "reason": "公开口径溢价15.82%（2026-12-14），综合费率1.00%；评分仅用于市场总览横向比较，首页长期持仓不自动换基。",
       "source_url": "https://fund.stockstar.com/funds/f10/fundzyj_159513.html"
     },
     {
       "code": "159501",
       "company": "嘉实",
       "name": "纳指100 ETF",
-      "premium": 17.09,
-      "premium_date": "2026-12-11",
+      "premium": 20.86,
+      "premium_date": "2026-12-14",
       "premium_source": "证券之星折溢价历史",
       "fee": 0.6,
       "tracking": "年化跟踪误差1.10%",
-      "score": 26,
+      "score": 11,
       "grade": "C｜等待回落",
-      "reason": "公开口径溢价17.09%（2026-12-11），综合费率0.60%；评分仅用于市场总览横向比较，首页长期持仓不自动换基。",
+      "reason": "公开口径溢价20.86%（2026-12-14），综合费率0.60%；评分仅用于市场总览横向比较，首页长期持仓不自动换基。",
       "source_url": "https://fund.stockstar.com/funds/f10/fundzyj_159501.html"
     },
     {
       "code": "159660",
       "company": "汇添富",
       "name": "纳指100 ETF",
-      "premium": 16.27,
-      "premium_date": "2026-12-15",
+      "premium": 18.04,
+      "premium_date": "2026-12-16",
       "premium_source": "HaoETF",
       "fee": 0.65,
       "tracking": null,
-      "score": 28,
+      "score": 21,
       "grade": "C｜等待回落",
-      "reason": "公开口径溢价16.27%（2026-12-15），综合费率0.65%；评分仅用于市场总览横向比较，首页长期持仓不自动换基。",
+      "reason": "公开口径溢价18.04%（2026-12-16），综合费率0.65%；评分仅用于市场总览横向比较，首页长期持仓不自动换基。",
       "source_url": "https://www.haoetf.com/qdii/159660"
     },
     {
       "code": "159696",
       "company": "易方达",
       "name": "纳指100 ETF",
-      "premium": 17.65,
-      "premium_date": "2026-12-11",
+      "premium": 21.08,
+      "premium_date": "2026-12-14",
       "premium_source": "证券之星折溢价历史",
       "fee": 0.6,
       "tracking": null,
-      "score": 23,
+      "score": 10,
       "grade": "C｜等待回落",
-      "reason": "公开口径溢价17.65%（2026-12-11），综合费率0.60%；评分仅用于市场总览横向比较，首页长期持仓不自动换基。",
+      "reason": "公开口径溢价21.08%（2026-12-14），综合费率0.60%；评分仅用于市场总览横向比较，首页长期持仓不自动换基。",
       "source_url": "https://fund.stockstar.com/funds/f10/fundzyj_159696.html"
     }
   ],
@@ -686,8 +686,16 @@
           "premium": 14.93
         },
         {
+          "date": "2026-12-14",
+          "premium": 19.08
+        },
+        {
           "date": "2026-12-15",
           "premium": 17.67
+        },
+        {
+          "date": "2026-12-16",
+          "premium": 19.41
         }
       ],
       "159632": [
@@ -1188,8 +1196,16 @@
           "premium": 12.71
         },
         {
+          "date": "2026-12-14",
+          "premium": 17.07
+        },
+        {
           "date": "2026-12-15",
           "premium": 15.63
+        },
+        {
+          "date": "2026-12-16",
+          "premium": 17.09
         }
       ],
       "513100": [
@@ -1690,8 +1706,16 @@
           "premium": 16.78
         },
         {
+          "date": "2026-12-14",
+          "premium": 20.69
+        },
+        {
           "date": "2026-12-15",
           "premium": 19.31
+        },
+        {
+          "date": "2026-12-16",
+          "premium": 21.08
         }
       ],
       "513300": [
@@ -2192,8 +2216,16 @@
           "premium": 13.93
         },
         {
+          "date": "2026-12-14",
+          "premium": 17.54
+        },
+        {
           "date": "2026-12-15",
           "premium": 16.4
+        },
+        {
+          "date": "2026-12-16",
+          "premium": 18.32
         }
       ],
       "513390": [
@@ -2696,6 +2728,10 @@
         {
           "date": "2026-12-15",
           "premium": 16.24
+        },
+        {
+          "date": "2026-12-16",
+          "premium": 17.79
         }
       ],
       "513870": [
@@ -3660,6 +3696,10 @@
         {
           "date": "2026-12-15",
           "premium": 17.99
+        },
+        {
+          "date": "2026-12-16",
+          "premium": 19.61
         }
       ],
       "513110": [
@@ -4170,6 +4210,10 @@
         {
           "date": "2026-12-15",
           "premium": 14.46
+        },
+        {
+          "date": "2026-12-16",
+          "premium": 16.2
         }
       ],
       "159513": [
@@ -4652,6 +4696,10 @@
         {
           "date": "2026-12-11",
           "premium": 12.01
+        },
+        {
+          "date": "2026-12-14",
+          "premium": 15.82
         }
       ],
       "159501": [
@@ -5114,6 +5162,10 @@
         {
           "date": "2026-12-11",
           "premium": 17.09
+        },
+        {
+          "date": "2026-12-14",
+          "premium": 20.86
         }
       ],
       "159660": [
@@ -5616,6 +5668,10 @@
         {
           "date": "2026-12-15",
           "premium": 16.27
+        },
+        {
+          "date": "2026-12-16",
+          "premium": 18.04
         }
       ],
       "159696": [
@@ -6078,6 +6134,10 @@
         {
           "date": "2026-12-11",
           "premium": 17.65
+        },
+        {
+          "date": "2026-12-14",
+          "premium": 21.08
         }
       ]
     },
@@ -6565,10 +6625,6 @@
     ],
     "ndx": [
       {
-        "date": "2026-06-24",
-        "value": 29220.06
-      },
-      {
         "date": "2026-06-25",
         "value": 29440.32
       },
@@ -7043,10 +7099,14 @@
       {
         "date": "2026-12-11",
         "value": 26312.85
+      },
+      {
+        "date": "2026-12-14",
+        "value": 25951.63
       }
     ]
   },
-  "checked_at": "2026-12-15 12:03:47",
+  "checked_at": "2026-12-16 04:52:11",
   "update_status": {
     "funds_updated": 12,
     "premium_history_updated": 12,
