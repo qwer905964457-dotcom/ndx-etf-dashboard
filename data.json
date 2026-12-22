@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 15:57:57",
+  "updated_at": "2026-12-22 17:31:32",
   "market_data_as_of": "2026-12-22",
   "source_note": "ETF溢价优先读取HaoETF公开页面，失败时回退到证券之星折溢价历史；溢价历史百分位通过证券之星历史样本与本地每日样本合并计算；VIX与纳指100优先使用Yahoo Finance公开行情序列，失败时回退Nasdaq官方历史接口、CBOE VIX CSV和Stooq CSV。抓取失败会保留旧值，不会用新时间覆盖成伪最新。综合评分仅用于市场总览横向比较。",
   "risk": {
@@ -35,14 +35,14 @@
       "code": "159632",
       "company": "华安",
       "name": "纳指100 ETF",
-      "premium": 15.93,
+      "premium": 15.92,
       "premium_date": "2026-12-22",
       "premium_source": "HaoETF",
       "fee": 0.8,
       "tracking": null,
       "score": 28,
       "grade": "C｜等待回落",
-      "reason": "公开口径溢价15.93%（2026-12-22），综合费率0.80%；评分仅用于市场总览横向比较，首页长期持仓不自动换基。",
+      "reason": "公开口径溢价15.92%（2026-12-22），综合费率0.80%；评分仅用于市场总览横向比较，首页长期持仓不自动换基。",
       "source_url": "https://www.haoetf.com/qdii/159632"
     },
     {
@@ -77,14 +77,14 @@
       "code": "513390",
       "company": "博时",
       "name": "纳指100 ETF",
-      "premium": 16.44,
+      "premium": 16.48,
       "premium_date": "2026-12-22",
       "premium_source": "HaoETF",
       "fee": 0.65,
       "tracking": null,
       "score": 28,
       "grade": "C｜等待回落",
-      "reason": "公开口径溢价16.44%（2026-12-22），综合费率0.65%；评分仅用于市场总览横向比较，首页长期持仓不自动换基。",
+      "reason": "公开口径溢价16.48%（2026-12-22），综合费率0.65%；评分仅用于市场总览横向比较，首页长期持仓不自动换基。",
       "source_url": "https://www.haoetf.com/qdii/513390"
     },
     {
@@ -105,28 +105,28 @@
       "code": "159659",
       "company": "招商",
       "name": "纳指100 ETF",
-      "premium": 17.41,
+      "premium": 17.44,
       "premium_date": "2026-12-22",
       "premium_source": "HaoETF",
       "fee": 0.65,
       "tracking": null,
       "score": 24,
       "grade": "C｜等待回落",
-      "reason": "公开口径溢价17.41%（2026-12-22），综合费率0.65%；评分仅用于市场总览横向比较，首页长期持仓不自动换基。",
+      "reason": "公开口径溢价17.44%（2026-12-22），综合费率0.65%；评分仅用于市场总览横向比较，首页长期持仓不自动换基。",
       "source_url": "https://www.haoetf.com/qdii/159659"
     },
     {
       "code": "513110",
       "company": "华泰柏瑞",
       "name": "纳指100 ETF",
-      "premium": 14.71,
+      "premium": 14.75,
       "premium_date": "2026-12-22",
       "premium_source": "HaoETF",
       "fee": 1.0,
       "tracking": null,
       "score": 31,
       "grade": "C｜等待回落",
-      "reason": "公开口径溢价14.71%（2026-12-22），综合费率1.00%；评分仅用于市场总览横向比较，首页长期持仓不自动换基。",
+      "reason": "公开口径溢价14.75%（2026-12-22），综合费率1.00%；评分仅用于市场总览横向比较，首页长期持仓不自动换基。",
       "source_url": "https://www.haoetf.com/qdii/513110"
     },
     {
@@ -161,14 +161,14 @@
       "code": "159660",
       "company": "汇添富",
       "name": "纳指100 ETF",
-      "premium": 16.38,
+      "premium": 16.41,
       "premium_date": "2026-12-22",
       "premium_source": "HaoETF",
       "fee": 0.65,
       "tracking": null,
       "score": 28,
       "grade": "C｜等待回落",
-      "reason": "公开口径溢价16.38%（2026-12-22），综合费率0.65%；评分仅用于市场总览横向比较，首页长期持仓不自动换基。",
+      "reason": "公开口径溢价16.41%（2026-12-22），综合费率0.65%；评分仅用于市场总览横向比较，首页长期持仓不自动换基。",
       "source_url": "https://www.haoetf.com/qdii/159660"
     },
     {
@@ -1237,7 +1237,7 @@
         },
         {
           "date": "2026-12-22",
-          "premium": 15.93
+          "premium": 15.92
         }
       ],
       "513100": [
@@ -2815,7 +2815,7 @@
         },
         {
           "date": "2026-12-22",
-          "premium": 16.44
+          "premium": 16.48
         }
       ],
       "513870": [
@@ -3823,7 +3823,7 @@
         },
         {
           "date": "2026-12-22",
-          "premium": 17.41
+          "premium": 17.44
         }
       ],
       "513110": [
@@ -4357,7 +4357,7 @@
         },
         {
           "date": "2026-12-22",
-          "premium": 14.71
+          "premium": 14.75
         }
       ],
       "159513": [
@@ -5867,7 +5867,7 @@
         },
         {
           "date": "2026-12-22",
-          "premium": 16.38
+          "premium": 16.41
         }
       ],
       "159696": [
@@ -7318,13 +7318,13 @@
       }
     ]
   },
-  "checked_at": "2026-12-22 15:57:57",
+  "checked_at": "2026-12-22 17:31:32",
   "update_status": {
     "funds_updated": 12,
     "premium_history_updated": 12,
     "risk_series_updated": 1,
     "errors": [
-      "^NDX: RuntimeError: Yahoo: RuntimeError: Yahoo失败: HTTPError: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/%5ENDX?range=6mo&interval=1d; Nasdaq: ReadTimeout: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=25); Stooq: RuntimeError: Stooq失败: ^ndx: ConnectTimeout: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=%5Endx&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f4c26a36420>, 'Connection to stooq.com timed out. (connect timeout=20)')); ndx.us: ConnectTimeout: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=ndx.us&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f4c26a36150>, 'Connection to stooq.com timed out. (connect timeout=20)')); nasdaq100.us: ConnectTimeout: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=nasdaq100.us&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f4c26a35c40>, 'Connection to stooq.com timed out. (connect timeout=20)'))"
+      "^NDX: RuntimeError: Yahoo: RuntimeError: Yahoo失败: HTTPError: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/%5ENDX?range=6mo&interval=1d; Nasdaq: ReadTimeout: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=25); Stooq: RuntimeError: Stooq失败: ^ndx: 点数不足; ndx.us: 点数不足; nasdaq100.us: 点数不足"
     ]
   },
   "settings": {
