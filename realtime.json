@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-25 15:30:07",
-  "updated_at": "2026-12-25 15:30:07",
+  "generated_at": "2026-12-25 23:05:18",
+  "updated_at": "2026-12-25 23:05:18",
   "market_status": {
     "date": "2026-12-25",
-    "time": "15:30:07",
+    "time": "23:05:18",
     "is_trading_day": true,
     "is_trading_session": false,
     "reason": "交易日",
@@ -30,7 +30,7 @@
       "change_pct": 0.84,
       "iopv": null,
       "premium": 19.62,
-      "data_time": "2026-12-25 15:29:28",
+      "data_time": "2026-12-25 23:04:28",
       "source": "HaoETF公开页面",
       "source_url": "https://www.haoetf.com/qdii/159941",
       "source_label": "公开分钟级溢价",
@@ -40,7 +40,7 @@
       "fresh_label": "分钟级数据，但非交易时段，只展示",
       "status": "高溢价",
       "error": null,
-      "quote_time": "2026-12-25 15:29:30",
+      "quote_time": "2026-12-25 15:34:21",
       "quote_source": "东方财富行情接口"
     },
     {
@@ -51,7 +51,7 @@
       "change_pct": 0.04,
       "iopv": null,
       "premium": 16.57,
-      "data_time": "2026-12-25 15:29:45",
+      "data_time": "2026-12-25 23:04:44",
       "source": "HaoETF公开页面",
       "source_url": "https://www.haoetf.com/qdii/159632",
       "source_label": "公开分钟级溢价",
@@ -61,7 +61,7 @@
       "fresh_label": "分钟级数据，但非交易时段，只展示",
       "status": "高溢价",
       "error": null,
-      "quote_time": "2026-12-25 15:29:15",
+      "quote_time": "2026-12-25 15:34:24",
       "quote_source": "东方财富行情接口"
     },
     {
@@ -72,7 +72,7 @@
       "change_pct": 0.45,
       "iopv": null,
       "premium": 19.93,
-      "data_time": "2026-12-25 15:29:27",
+      "data_time": "2026-12-25 23:04:26",
       "source": "HaoETF公开页面",
       "source_url": "https://www.haoetf.com/qdii/513100",
       "source_label": "公开分钟级溢价",
@@ -82,7 +82,7 @@
       "fresh_label": "分钟级数据，但非交易时段，只展示",
       "status": "高溢价",
       "error": null,
-      "quote_time": "2026-12-25 15:29:37",
+      "quote_time": "2026-12-25 16:12:00",
       "quote_source": "东方财富行情接口"
     },
     {
@@ -93,7 +93,7 @@
       "change_pct": -0.11,
       "iopv": null,
       "premium": 18.14,
-      "data_time": "2026-12-25 15:29:44",
+      "data_time": "2026-12-25 23:04:42",
       "source": "HaoETF公开页面",
       "source_url": "https://www.haoetf.com/qdii/513300",
       "source_label": "公开分钟级溢价",
@@ -103,7 +103,7 @@
       "fresh_label": "分钟级数据，但非交易时段，只展示",
       "status": "高溢价",
       "error": null,
-      "quote_time": "2026-12-25 15:29:31",
+      "quote_time": "2026-12-25 16:11:58",
       "quote_source": "东方财富行情接口"
     },
     {
@@ -114,7 +114,7 @@
       "change_pct": 0.04,
       "iopv": null,
       "premium": 16.42,
-      "data_time": "2026-12-25 15:29:57",
+      "data_time": "2026-12-25 23:04:59",
       "source": "HaoETF公开页面",
       "source_url": "https://www.haoetf.com/qdii/513390",
       "source_label": "公开分钟级溢价",
@@ -124,7 +124,7 @@
       "fresh_label": "分钟级数据，但非交易时段，只展示",
       "status": "高溢价",
       "error": null,
-      "quote_time": "2026-12-25 15:30:06",
+      "quote_time": "2026-12-25 16:11:36",
       "quote_source": "东方财富行情接口"
     },
     {
@@ -145,7 +145,7 @@
       "fresh_label": "溢价暂无数据，不提醒",
       "status": "暂无数据",
       "error": "513870: HaoETF: RuntimeError: HaoETF未解析到溢价",
-      "quote_time": "2026-12-25 15:29:42",
+      "quote_time": "2026-12-25 16:11:46",
       "quote_source": "东方财富行情接口"
     },
     {
@@ -156,7 +156,7 @@
       "change_pct": 0.34,
       "iopv": null,
       "premium": 17.96,
-      "data_time": "2026-12-25 15:30:00",
+      "data_time": "2026-12-25 23:05:03",
       "source": "HaoETF公开页面",
       "source_url": "https://www.haoetf.com/qdii/159659",
       "source_label": "公开分钟级溢价",
@@ -166,7 +166,7 @@
       "fresh_label": "分钟级数据，但非交易时段，只展示",
       "status": "高溢价",
       "error": null,
-      "quote_time": "2026-12-25 15:29:45",
+      "quote_time": "2026-12-25 15:34:09",
       "quote_source": "东方财富行情接口"
     },
     {
@@ -177,7 +177,7 @@
       "change_pct": -0.04,
       "iopv": null,
       "premium": 15.29,
-      "data_time": "2026-12-25 15:29:56",
+      "data_time": "2026-12-25 23:04:58",
       "source": "HaoETF公开页面",
       "source_url": "https://www.haoetf.com/qdii/513110",
       "source_label": "公开分钟级溢价",
@@ -187,7 +187,7 @@
       "fresh_label": "分钟级数据，但非交易时段，只展示",
       "status": "高溢价",
       "error": null,
-      "quote_time": "2026-12-25 15:29:40",
+      "quote_time": "2026-12-25 16:11:57",
       "quote_source": "东方财富行情接口"
     },
     {
@@ -208,7 +208,7 @@
       "fresh_label": "溢价暂无数据，不提醒",
       "status": "暂无数据",
       "error": "159513: HaoETF: RuntimeError: HaoETF未解析到溢价",
-      "quote_time": "2026-12-25 15:29:30",
+      "quote_time": "2026-12-25 15:34:12",
       "quote_source": "东方财富行情接口"
     },
     {
@@ -229,7 +229,7 @@
       "fresh_label": "溢价暂无数据，不提醒",
       "status": "暂无数据",
       "error": "159501: HaoETF: RuntimeError: HaoETF未解析到溢价",
-      "quote_time": "2026-12-25 15:30:03",
+      "quote_time": "2026-12-25 15:34:03",
       "quote_source": "东方财富行情接口"
     },
     {
@@ -240,7 +240,7 @@
       "change_pct": 0.08,
       "iopv": null,
       "premium": 16.39,
-      "data_time": "2026-12-25 15:29:59",
+      "data_time": "2026-12-25 23:05:01",
       "source": "HaoETF公开页面",
       "source_url": "https://www.haoetf.com/qdii/159660",
       "source_label": "公开分钟级溢价",
@@ -250,7 +250,7 @@
       "fresh_label": "分钟级数据，但非交易时段，只展示",
       "status": "高溢价",
       "error": null,
-      "quote_time": "2026-12-25 15:28:30",
+      "quote_time": "2026-12-25 15:34:45",
       "quote_source": "东方财富行情接口"
     },
     {
@@ -271,7 +271,7 @@
       "fresh_label": "溢价暂无数据，不提醒",
       "status": "暂无数据",
       "error": "159696: HaoETF: RuntimeError: HaoETF未解析到溢价",
-      "quote_time": "2026-12-25 15:29:15",
+      "quote_time": "2026-12-25 15:34:15",
       "quote_source": "东方财富行情接口"
     }
   ],
