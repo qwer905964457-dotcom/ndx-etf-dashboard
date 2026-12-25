@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 17:31:30",
+  "updated_at": "2026-12-25 19:03:31",
   "market_data_as_of": "2026-12-25",
   "source_note": "ETF溢价优先读取HaoETF公开页面，失败时回退到证券之星折溢价历史；溢价历史百分位通过证券之星历史样本与本地每日样本合并计算；VIX与纳指100优先使用Yahoo Finance公开行情序列，失败时回退Nasdaq官方历史接口、CBOE VIX CSV和Stooq CSV。抓取失败会保留旧值，不会用新时间覆盖成伪最新。综合评分仅用于市场总览横向比较。",
   "risk": {
@@ -11,7 +11,7 @@
     "vol60": 32.4,
     "pe": null,
     "vix_date": "2026-12-24",
-    "vix_source": "CBOE VIX历史CSV",
+    "vix_source": "Yahoo Finance ^VIX",
     "ndx_date": "2026-12-16",
     "ndx_source": "Nasdaq官方历史接口 NDX",
     "drawdown_from_high": -15.92
@@ -6900,19 +6900,19 @@
       },
       {
         "date": "2026-11-27",
-        "value": 23.76
+        "value": 23.81
       },
       {
         "date": "2026-11-30",
-        "value": 21.85
+        "value": 21.96
       },
       {
         "date": "2026-12-01",
-        "value": 19.08
+        "value": 19.26
       },
       {
         "date": "2026-12-02",
-        "value": 18.21
+        "value": 18.38
       },
       {
         "date": "2026-12-03",
@@ -7462,13 +7462,13 @@
       }
     ]
   },
-  "checked_at": "2026-12-25 17:31:30",
+  "checked_at": "2026-12-25 19:03:31",
   "update_status": {
     "funds_updated": 12,
     "premium_history_updated": 12,
     "risk_series_updated": 1,
     "errors": [
-      "^NDX: RuntimeError: Yahoo: RuntimeError: Yahoo失败: HTTPError: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/%5ENDX?range=6mo&interval=1d; Nasdaq: ReadTimeout: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=25); Stooq: RuntimeError: Stooq失败: ^ndx: ConnectTimeout: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=%5Endx&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f12b1b990d0>, 'Connection to stooq.com timed out. (connect timeout=20)')); ndx.us: ConnectTimeout: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=ndx.us&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f12b1b99280>, 'Connection to stooq.com timed out. (connect timeout=20)')); nasdaq100.us: ConnectTimeout: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=nasdaq100.us&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f12b1b99670>, 'Connection to stooq.com timed out. (connect timeout=20)'))"
+      "^NDX: RuntimeError: Yahoo: RuntimeError: Yahoo失败: HTTPError: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/%5ENDX?range=6mo&interval=1d; Nasdaq: ReadTimeout: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=25); Stooq: RuntimeError: Stooq失败: ^ndx: 点数不足; ndx.us: 点数不足; nasdaq100.us: 点数不足"
     ]
   },
   "settings": {
