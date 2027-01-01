@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 16:53:54",
+  "updated_at": "2027-01-01 18:11:47",
   "market_data_as_of": "2027-12-31",
   "source_note": "ETF溢价优先读取HaoETF公开页面，失败时回退到证券之星折溢价历史；溢价历史百分位通过证券之星历史样本与本地每日样本合并计算；VIX与纳指100优先使用Yahoo Finance公开行情序列，失败时回退Nasdaq官方历史接口、CBOE VIX CSV和Stooq CSV。抓取失败会保留旧值，不会用新时间覆盖成伪最新。综合评分仅用于市场总览横向比较。",
   "risk": {
@@ -735,7 +735,7 @@
         },
         {
           "date": "2026-12-30",
-          "premium": 18.69
+          "premium": 19.52
         },
         {
           "date": "2026-12-31",
@@ -2409,7 +2409,7 @@
         },
         {
           "date": "2026-12-30",
-          "premium": 17.55
+          "premium": 18.69
         },
         {
           "date": "2026-12-31",
@@ -7702,9 +7702,9 @@
       }
     ]
   },
-  "checked_at": "2027-01-01 16:53:54",
+  "checked_at": "2027-01-01 18:11:47",
   "update_status": {
-    "funds_updated": 12,
+    "funds_updated": 11,
     "premium_history_updated": 12,
     "risk_series_updated": 1,
     "errors": [
